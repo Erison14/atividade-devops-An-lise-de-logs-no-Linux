@@ -2,9 +2,6 @@
 
 
 
-
-# Laboratório de Análise de Logs no Linux
-
 Este repositório contém as resoluções da Lista 5 de análise de logs e automação. Todo o trabalho prático foi desenvolvido e testado utilizando o terminal do **Google Cloud Shell** (ambiente Linux/Ubuntu).
 
 ### Ferramentas Utilizadas
